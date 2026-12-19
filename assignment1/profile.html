@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
     </head>
     
 
@@ -20,8 +21,9 @@
     </nav>
 </header>
 <main>
-  <section id="about"><h2> About me</h2>
-        <img src="image.jpeg" alt="profile picture" width="150"><br>
+  <section id="about" class="card">
+    <h2> About me</h2>
+        <img src="image.jpeg" alt="profile picture" width="150" class="profile-photo"><br>
         <p>  Hello I am third year computer engineering student learning web development. In free time i love listening music and travel. </p>
        <p> Visit 
         <a href="https://developer.mozilla.org/"  target="_blank" rel="noopener">
@@ -32,8 +34,8 @@
         <br>
 
 
-        <section id="education"><h2>Education</h2>
-      
+        <section id="education" class="card">
+            <h2>Education</h2>
         <table border="1">
             <thead>
         <tr>
@@ -63,7 +65,10 @@
 </section>
 
 
-        <section id="interest"><h2>Interest and goals</h2>
+        <section id="interest" class="card">
+            <h2>Interest and goals</h2>
+            <div class="ineterst-row">
+            <div class="ineterst-box">
         <h3>My hobbies</h3>
         <ul>
         <li>listening music</li>
@@ -71,26 +76,31 @@
         <li>travelling</li>
         <li>sleeping</li>
         </ul>
+        </div>
+        <div class="ineterst-box">
         <h3 >My goals</h3>
         <ol>
         <li>create a better project</li>
         <li>develop and use any skill</li>
         <li>learn playing  guitar</li>
         </ol>
+        </div>
+        </div>
         </section>
 
-<section id="contacts"><h2>Contacts</h2>
+<section id="contacts" class="=card">
+    <h2>Contacts</h2>
 
 <form action="#" method="post">
 
 <label for ="name">Name</label><br>
-<input type ="text" id ="name" name="name" required><br>
+<input type ="text" id ="name" name="name" class="field" required><br>
 
 <label for ="email">Email</label><br>
-<input type ="email" id ="email" name="email" required><br>
+<input type ="email" id ="email" name="email" class="field" required><br>
 
 <label for ="phone">Phone(10 digits)</label><br>
-<input type ="tel" id ="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+<input type ="tel" id ="phone" name="phone" class="field" pattern="[0-9]{10}" maxlength="10" required>
 
 <fieldset>
     <legend>Gender</legend>
